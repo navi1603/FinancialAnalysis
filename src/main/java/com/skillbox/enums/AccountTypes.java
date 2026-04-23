@@ -17,6 +17,7 @@ public enum AccountTypes {
     public static AccountTypes valueOfIgnoreCode(String name) {
         return valueOf(name.toUpperCase());
     }
+
     public static AccountTypes valueOf(int code) {
         for (AccountTypes type : AccountTypes.values()) {
             if (type.getCode() == code) {
